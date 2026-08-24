@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://dxih6g8cvtyhk"]
+
+[ext_resource type="Shader" uid="uid://c6qhkhar3xobg" path="res://DevTools/Imported (Temp)/Shaders/edge_detection.gdshader" id="1_31mpn"]
+
+[sub_resource type="Environment" id="Environment_hwufq"]
+background_mode = 1
+background_color = Color(0.0421232, 0, 0.078171775, 1)
+
+[sub_resource type="QuadMesh" id="QuadMesh_31mpn"]
+flip_faces = true
+size = Vector2(2, 2)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_t4qal"]
+render_priority = 0
+shader = ExtResource("1_31mpn")
+
+[node name="temp_environment" type="Node3D" unique_id=50326375]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=852530817]
+environment = SubResource("Environment_hwufq")
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=1618726534]
+transform = Transform3D(-0.5214134, -0.015885059, 0.8531563, -1.8626449e-09, -0.9998267, -0.018615939, 0.8533042, -0.009706601, 0.521323, 7.1084433, 1.4093051, 10.005627)
+spot_range = 12.683757
+spot_angle = 37.968746
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=1588379113]
+transform = Transform3D(1, 0, 0, 0, -0.009308367, 0.99995667, 0, -0.99995667, -0.009308367, 4.135974, 10.97205, 5.921461)
+spot_range = 20.703373
+spot_angle = 37.968746
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=693785211]
+transform = Transform3D(0.7869858, 0.34803084, -0.5094389, -0.008124695, 0.8314838, 0.5554896, 0.6169177, -0.43302336, 0.65719354, -5.5002637, 10.403481, 14.649557)
+projection = 1
+fov = 128.86008
+size = 9.022417
+
+[node name="AreaLight3D" type="AreaLight3D" parent="." unique_id=135422317]
+transform = Transform3D(0.8850568, -0.46546295, -0.004332887, 0, -0.009308367, 0.99995667, -0.4654831, -0.88501847, -0.008238433, 3.0796661, 2.3072658, 2.3662462)
+light_color = Color(0.9995131, 0.99566644, 0.9999998, 1)
+light_energy = 1.969
+light_size = 0.744
+area_size = Vector2(0.08052063, 0.023283958)
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=511195052]
+visible = false
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stretch = true
+stretch_shrink = 3
+
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer" unique_id=1621819203]
+handle_input_locally = false
+size = Vector2i(640, 360)
+render_target_update_mode = 0
+
+[node name="Camera3D" type="Camera3D" parent="SubViewportContainer/SubViewport" unique_id=1309875485]
+transform = Transform3D(0.8062156, 0.25779712, -0.5325008, 0.003294997, 0.89809895, 0.43978113, 0.59161276, -0.35631296, 0.72321194, -3.156259, 7.3568745, 12.370389)
+projection = 1
+size = 8.862472
+far = 200.0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="SubViewportContainer/SubViewport/Camera3D" unique_id=1219315629]
+transform = Transform3D(0.9940773, -0.090483874, -0.060198784, 0.09861034, 0.983814, 0.14961922, 0.045685887, -0.15466937, 0.9869093, -0.12101507, 0.2283864, -0.34705734)
+cast_shadow = 0
+extra_cull_margin = 16384.0
+mesh = SubResource("QuadMesh_31mpn")
+surface_material_override/0 = SubResource("ShaderMaterial_t4qal")

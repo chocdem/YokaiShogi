@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cvkc3atfv2r02"]
+
+[ext_resource type="Shader" uid="uid://c0o0ou44t1y3l" path="res://Shogi Context/Piece Manager/Resources/perfect_outline_shader.gdshader" id="1_sxu5v"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_sxu5v")
+shader_parameter/outline_color = Color(0.93992615, 0.22123012, 0.99999994, 1)
+shader_parameter/outline_width = 6.0

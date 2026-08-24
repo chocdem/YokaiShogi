@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cyohd7ragsg2g"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_xj5po"]
+height = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_n642a"]
+albedo_color = Color(0.21363533, 0.7661411, 0, 1)
+
+[node name="MeshInstance3D" type="MeshInstance3D" unique_id=292700384]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0.5, 0)
+mesh = SubResource("CylinderMesh_xj5po")
+surface_material_override/0 = SubResource("StandardMaterial3D_n642a")

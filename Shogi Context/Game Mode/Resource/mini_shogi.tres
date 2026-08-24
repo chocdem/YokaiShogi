@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="GameModeBase" format=3 uid="uid://bobomyaj3fyp7"]
+
+[ext_resource type="Script" uid="uid://d220c7yjp6ne" path="res://Shogi Context/Game Mode/Scripts/game_mode_resource.gd" id="1_tkjjj"]
+
+[resource]
+script = ExtResource("1_tkjjj")
+file = 5
+rank = 5
+player_one_piece_coordinates = Dictionary[int, Vector3i]({
+0: Vector3i(1, 0, 1),
+1: Vector3i(1, 0, 5),
+2: Vector3i(1, 0, 4),
+7: Vector3i(2, 0, 1)
+})
+player_two_piece_coordinates = Dictionary[int, Vector3i]({
+0: Vector3i(5, 0, 5),
+1: Vector3i(5, 0, 1),
+2: Vector3i(5, 0, 2),
+7: Vector3i(4, 0, 5)
+})
+metadata/_custom_type_script = "uid://d220c7yjp6ne"

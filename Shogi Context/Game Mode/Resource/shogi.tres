@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="GameModeBase" format=3 uid="uid://dabdo8wu107eo"]
+
+[ext_resource type="Script" uid="uid://d220c7yjp6ne" path="res://Shogi Context/Game Mode/Scripts/game_mode_resource.gd" id="1_rwbol"]
+
+[resource]
+script = ExtResource("1_rwbol")
+board_size_file = 9
+board_size_rank = 9
+metadata/_custom_type_script = "uid://d220c7yjp6ne"
