@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://2pkv3wx14fa2"]
+
+[ext_resource type="Script" uid="uid://ckbflnxcycy3h" path="res://Shogi Context/Board Manager/Board/Scripts/grid_constructor.gd" id="1_yoc6q"]
+
+[node name="GridManager" type="Node" unique_id=442770844]
+script = ExtResource("1_yoc6q")

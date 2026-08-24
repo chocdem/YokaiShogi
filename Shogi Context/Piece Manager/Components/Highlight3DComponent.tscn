@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b7248ecoqyn8x"]
+
+[ext_resource type="Script" uid="uid://cm44s1btmbjwc" path="res://Shogi Context/Piece Manager/Components/Scripts/highlight_3d_component.gd" id="1_a6vmy"]
+
+[node name="Highlight3DComponent" type="Node" unique_id=1524372184]
+script = ExtResource("1_a6vmy")

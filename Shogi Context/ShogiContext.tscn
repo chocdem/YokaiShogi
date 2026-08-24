@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b6xsvgfpdngqm"]
+
+[ext_resource type="Script" uid="uid://doj5og6lxs4ba" path="res://Shogi Context/shogi_context.gd" id="1_r03sj"]
+[ext_resource type="Resource" uid="uid://bobomyaj3fyp7" path="res://Shogi Context/Game Mode/Resource/mini_shogi.tres" id="2_ge8vy"]
+[ext_resource type="PackedScene" uid="uid://dxih6g8cvtyhk" path="res://DevTools/TempEnviroment.tscn" id="2_pqlmo"]
+[ext_resource type="PackedScene" uid="uid://by1c203u4qx01" path="res://Shogi Context/Piece Manager/PieceManager.tscn" id="3_ulgwc"]
+[ext_resource type="PackedScene" uid="uid://bsqpfpu0r213p" path="res://Shogi Context/Board Manager/Board/Scenes/BoardManager.tscn" id="4_fxlvp"]
+
+[node name="ShogiContext" type="Node" unique_id=847080521]
+script = ExtResource("1_r03sj")
+game_mode = ExtResource("2_ge8vy")
+
+[node name="temp_environment" parent="." unique_id=50326375 instance=ExtResource("2_pqlmo")]
+
+[node name="PieceManager" parent="." unique_id=94306162 instance=ExtResource("3_ulgwc")]
+
+[node name="BoardManager" parent="." unique_id=921224412 instance=ExtResource("4_fxlvp")]

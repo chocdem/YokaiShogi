@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dfmh4cj4cvlgm"]
+
+[ext_resource type="Script" uid="uid://b3mhpi087vldm" path="res://Shogi Context/Piece Manager/piece.gd" id="1_mwlof"]
+[ext_resource type="PackedScene" uid="uid://b7248ecoqyn8x" path="res://Shogi Context/Piece Manager/Components/Highlight3DComponent.tscn" id="2_bjof7"]
+
+[node name="Piece" type="Node" unique_id=589206440]
+script = ExtResource("1_mwlof")
+
+[node name="Highlight3DComponent" parent="." unique_id=1524372184 instance=ExtResource("2_bjof7")]

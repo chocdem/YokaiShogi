@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="MovesBase" format=3 uid="uid://c7jw5v41bdjn7"]
+
+[ext_resource type="Script" uid="uid://cpv6wqghdarow" path="res://Shogi Context/Piece Manager/Scripts/moves_base_resource.gd" id="1_gty8j"]
+
+[resource]
+script = ExtResource("1_gty8j")
+sliding_directions = Array[Vector3i]([Vector3i(1, 0, 0), Vector3i(-1, 0, 0), Vector3i(0, 0, 1), Vector3i(0, 0, -1)])
+metadata/_custom_type_script = "uid://cpv6wqghdarow"

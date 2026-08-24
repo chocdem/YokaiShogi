@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://by1c203u4qx01"]
+
+[ext_resource type="Script" uid="uid://cypduytack2ud" path="res://Shogi Context/Piece Manager/piece_manager.gd" id="1_guwan"]
+[ext_resource type="PackedScene" uid="uid://cpefue51jhnp0" path="res://Shogi Context/Piece Manager/PieceConstructor.tscn" id="2_nu35g"]
+[ext_resource type="Script" uid="uid://bbftuh8si1sy8" path="res://Shogi Context/Piece Manager/player_base.gd" id="3_roxrt"]
+[ext_resource type="PackedScene" uid="uid://cyohd7ragsg2g" path="res://DevTools/TileMarker.tscn" id="4_5n1ss"]
+
+[node name="PieceManager" type="Node" unique_id=94306162]
+script = ExtResource("1_guwan")
+
+[node name="PieceConstructor" parent="." unique_id=689284321 instance=ExtResource("2_nu35g")]
+
+[node name="PlayerOne" type="Node" parent="." unique_id=138352069]
+script = ExtResource("3_roxrt")
+tile_marker = ExtResource("4_5n1ss")
+metadata/_custom_type_script = "uid://bbftuh8si1sy8"
+
+[node name="PlayerTwo" type="Node" parent="." unique_id=1927357266]
+script = ExtResource("3_roxrt")
+tile_marker = ExtResource("4_5n1ss")
+metadata/_custom_type_script = "uid://bbftuh8si1sy8"

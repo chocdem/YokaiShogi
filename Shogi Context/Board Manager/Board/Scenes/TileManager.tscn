@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://donuwp6q5256x"]
+
+[ext_resource type="Script" uid="uid://dtkm4rnqn4vql" path="res://Shogi Context/Board Manager/Board/Scripts/tile_manager.gd" id="1_4lqc1"]
+[ext_resource type="PackedScene" uid="uid://7l25cunem5p3" path="res://Shogi Context/Board Manager/Board/Blender Models/glb/BoardTileOne.glb" id="2_idcur"]
+
+[node name="TileManager" type="Node" unique_id=347098257]
+script = ExtResource("1_4lqc1")
+board_tile_library = Array[PackedScene]([ExtResource("2_idcur")])

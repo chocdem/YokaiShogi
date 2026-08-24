@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cpefue51jhnp0"]
+
+[ext_resource type="Script" uid="uid://pccyt7apq1tu" path="res://Shogi Context/Piece Manager/piece_constructor.gd" id="1_tqqas"]
+[ext_resource type="Script" uid="uid://b3mhpi087vldm" path="res://Shogi Context/Piece Manager/piece.gd" id="2_wlbpw"]
+[ext_resource type="PackedScene" uid="uid://b7248ecoqyn8x" path="res://Shogi Context/Piece Manager/Components/Highlight3DComponent.tscn" id="3_20pcn"]
+[ext_resource type="PackedScene" uid="uid://kg7dm8erxf64" path="res://Shogi Context/Piece Manager/Piece Types/Bishop/bishop_model.glb" id="3_wlbpw"]
+[ext_resource type="Material" uid="uid://cvkc3atfv2r02" path="res://Shogi Context/Piece Manager/Resources/outline_material.tres" id="4_rhns8"]
+[ext_resource type="Resource" uid="uid://c5cijt0gqutrs" path="res://Shogi Context/Piece Manager/Piece Types/Bishop/bishop_movement.tres" id="4_wlbpw"]
+[ext_resource type="PackedScene" uid="uid://d4mqdq74f2itu" path="res://Shogi Context/Piece Manager/Piece Types/King/king_model.glb" id="5_5mtu4"]
+[ext_resource type="Resource" uid="uid://obupp31xpw5o" path="res://Shogi Context/Piece Manager/Piece Types/King/king_movement.tres" id="6_5yqoq"]
+[ext_resource type="PackedScene" uid="uid://bqq8u47yay7bg" path="res://Shogi Context/Piece Manager/Piece Types/Rook/rook_model.glb" id="7_6au8h"]
+[ext_resource type="Resource" uid="uid://c7jw5v41bdjn7" path="res://Shogi Context/Piece Manager/Piece Types/Rook/rook_movement.tres" id="8_8trdu"]
+[ext_resource type="PackedScene" uid="uid://4nuovag75xok" path="res://Shogi Context/Piece Manager/Piece Types/Pawn/pawn_model.glb" id="10_5yqoq"]
+[ext_resource type="Resource" uid="uid://b7bxn720kuh44" path="res://Shogi Context/Piece Manager/Piece Types/Pawn/pawn_movement.tres" id="12_otk2e"]
+
+[node name="PieceConstructor" type="Node" unique_id=689284321]
+script = ExtResource("1_tqqas")
+piece_script = ExtResource("2_wlbpw")
+highlight_component = ExtResource("3_20pcn")
+highlight_component_material = ExtResource("4_rhns8")
+default_king_model = ExtResource("5_5mtu4")
+default_king_moves = ExtResource("6_5yqoq")
+default_bishop_model = ExtResource("3_wlbpw")
+default_bishop_moves = ExtResource("4_wlbpw")
+default_rook_model = ExtResource("7_6au8h")
+default_rook_moves = ExtResource("8_8trdu")
+default_pawn_model = ExtResource("10_5yqoq")
+default_pawn_moves = ExtResource("12_otk2e")
